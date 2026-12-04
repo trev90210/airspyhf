@@ -103,7 +103,7 @@ jobs:
         mkdir build
         cd build
         ls
-        cmake ../ -G "MSYS Makefiles" -DLIBUSB_INCLUDE_DIR=/usr/local/include/libusb-1.0/
+        cmake ../ -G "MSYS Makefiles" -DLIBUSB_INCLUDE_DIR="${{ runner.workspace }}/libusb/include/libusb-1.0/"
         make
 
     - name: List airspy 1
