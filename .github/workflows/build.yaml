@@ -45,6 +45,7 @@ jobs:
           path: librtlsdr_build_${{ matrix.os }}.tar.gz
   build_macos:
     strategy:
+      fail-fast: false
       matrix:
         os:
           - macos-latest
