@@ -32,7 +32,7 @@ jobs:
           make
       - name: compress
         run: |
-          tar zcvf librtlsdr_build_${{ matrix.os }}.tar.gz \
+          tar zcvf libairspy _build_${{ matrix.os }}.tar.gz \
           --directory=build/src \
           --exclude=CMakeFiles \
           --exclude=*.cmake \
@@ -42,7 +42,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.os }}_latest_build
-          path: librtlsdr_build_${{ matrix.os }}.tar.gz
+          path: libairspy _build_${{ matrix.os }}.tar.gz
   build_macos:
     strategy:
       fail-fast: false
@@ -63,14 +63,14 @@ jobs:
           make
       - name: compress
         run: |
-          tar zcvf librtlsdr_build_${{ matrix.os }}.tar.gz --directory=build/src \
+          tar zcvf libairspy _build_${{ matrix.os }}.tar.gz --directory=build/src \
           --exclude=CMakeFiles --exclude=*.cmake --exclude=Makefile \
           --exclude=rtl_app_ver.h .
       - name: Upload Artifact
         uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.os }}_latest_build
-          path: librtlsdr_build_${{ matrix.os }}.tar.gz
+          path: libairspy _build_${{ matrix.os }}.tar.gz
   cross_build_win32_win64_latest:
     strategy:
       fail-fast: false
@@ -110,40 +110,40 @@ jobs:
       - name: upload w32 static artifact
         uses: actions/upload-artifact@v4
         with:
-          name: rtlsdr-bin-w32_static
-          path: rtlsdr-bin-w32_static/bin/
+          name: airspy -bin-w32_static
+          path: airspy -bin-w32_static/bin/
       - name: upload w32 static_udpsrv artifact
         uses: actions/upload-artifact@v4
         with:
-          name: rtlsdr-bin-w32_static_udpsrv
-          path: rtlsdr-bin-w32_static_udpsrv/bin/
+          name: airspy -bin-w32_static_udpsrv
+          path: airspy -bin-w32_static_udpsrv/bin/
       - name: upload w32 dlldep artifact
         uses: actions/upload-artifact@v4
         with:
-          name: rtlsdr-bin-w32_dlldep
-          path: rtlsdr-bin-w32_dlldep/bin/
+          name: airspy -bin-w32_dlldep
+          path: airspy -bin-w32_dlldep/bin/
       - name: upload w32 dlldep_udpsrv artifact
         uses: actions/upload-artifact@v4
         with:
-          name: rtlsdr-bin-w32_dlldep_udpsrv
-          path: rtlsdr-bin-w32_dlldep_udpsrv/bin/
+          name: airspy -bin-w32_dlldep_udpsrv
+          path: airspy -bin-w32_dlldep_udpsrv/bin/
       - name: upload w64 static artifact
         uses: actions/upload-artifact@v4
         with:
-          name: rtlsdr-bin-w64_static
-          path: rtlsdr-bin-w64_static/bin/
+          name: airspy -bin-w64_static
+          path: airspy -bin-w64_static/bin/
       - name: upload w64 static_udpsrv artifact
         uses: actions/upload-artifact@v4
         with:
-          name: rtlsdr-bin-w64_static_udpsrv
-          path: rtlsdr-bin-w64_static_udpsrv/bin/
+          name: airspy -bin-w64_static_udpsrv
+          path: airspy -bin-w64_static_udpsrv/bin/
       - name: upload w64 dlldep artifact
         uses: actions/upload-artifact@v4
         with:
-          name: rtlsdr-bin-w64_dlldep
-          path: rtlsdr-bin-w64_dlldep/bin/
+          name: airspy -bin-w64_dlldep
+          path: airspy -bin-w64_dlldep/bin/
       - name: upload w64 dlldep_udpsrv artifact
         uses: actions/upload-artifact@v4
         with:
-          name: rtlsdr-bin-w64_dlldep_udpsrv
-          path: rtlsdr-bin-w64_dlldep_udpsrv/bin/
+          name: airspy -bin-w64_dlldep_udpsrv
+          path: airspy -bin-w64_dlldep_udpsrv/bin/

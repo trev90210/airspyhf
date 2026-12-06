@@ -117,7 +117,7 @@ jobs:
         cmake --build build_rtl-sdr --config Release --verbose
         echo "*********************************************"
 
-    - name: List rtlsdr 2
+    - name: List airspy  2
       run: |
         ls 
         ls -Recurse -Exclude ".git,libusb,pthread-win32,debian"
@@ -145,7 +145,7 @@ jobs:
           echo "*********************************************"
           cat "${{ github.workspace }}/build/cmake_install.cmake"
           echo "*********************************************"
-          cat "${{ github.workspace }}/build\src\rtlsdr.vcxproj"
+          cat "${{ github.workspace }}/build\src\airspy .vcxproj"
           echo "*********************************************"
     
 
@@ -169,7 +169,7 @@ jobs:
       with:
         name: rtl-sdr-blog_dist
         path: |
-            dist/lib/rtlsdr.lib
+            dist/lib/airspy .lib
             dist/bin
             dist/include
             COPYING
