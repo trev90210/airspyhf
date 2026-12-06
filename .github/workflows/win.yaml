@@ -96,7 +96,7 @@ jobs:
           echo "********************************************"
           cd ..
 
-    - name: airspy configure build
+    - name: airspyconfigure build
       working-directory: ${{github.workspace}}
       run: |
         cd ${{github.workspace}}
@@ -106,7 +106,7 @@ jobs:
         cmake ../ -G "MSYS Makefiles" -DLIBUSB_INCLUDE_DIR="${{ runner.workspace }}/libusb/include/libusb-1.0/"
         make
 
-    - name: List airspy 1
+    - name: List airspy1
       run: |
         ls -Recurse -Exclude ".git,libusb,pthread-win32,debian"
         ## cd ..
@@ -117,7 +117,7 @@ jobs:
         cmake --build build_rtl-sdr --config Release --verbose
         echo "*********************************************"
 
-    - name: List airspy  2
+    - name: List airspy 2
       run: |
         ls 
         ls -Recurse -Exclude ".git,libusb,pthread-win32,debian"
@@ -145,7 +145,7 @@ jobs:
           echo "*********************************************"
           cat "${{ github.workspace }}/build/cmake_install.cmake"
           echo "*********************************************"
-          cat "${{ github.workspace }}/build\src\airspy .vcxproj"
+          cat "${{ github.workspace }}/build\src\airspy.vcxproj"
           echo "*********************************************"
     
 
@@ -169,7 +169,7 @@ jobs:
       with:
         name: rtl-sdr-blog_dist
         path: |
-            dist/lib/airspy .lib
+            dist/lib/airspy.lib
             dist/bin
             dist/include
             COPYING
