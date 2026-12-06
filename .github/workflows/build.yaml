@@ -63,6 +63,7 @@ jobs:
           make
       - name: compress
         run: |
+          ls -Recurse -Exclude ".git,libusb,pthread-win32,debian"
           tar zcvf libairspy_build_${{ matrix.os }}.tar.gz --directory=src \
           --exclude=CMakeFiles --exclude=*.cmake --exclude=Makefile \
           --exclude=rtl_app_ver.h .
