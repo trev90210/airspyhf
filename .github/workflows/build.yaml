@@ -33,7 +33,7 @@ jobs:
       - name: compress
         run: |
           tar zcvf libairspy_build_${{ matrix.os }}.tar.gz \
-          --directory=build/src \
+          --directory=libairspyhf tools \
           --exclude=CMakeFiles \
           --exclude=*.cmake \
           --exclude=Makefile \
@@ -65,7 +65,7 @@ jobs:
         run: |
           ls -lasR
           echo ***********
-          tar zcvf libairspy_build_${{ matrix.os }}.tar.gz --directory=. \
+          tar zcvf libairspy_build_${{ matrix.os }}.tar.gz --directory=libairspyhf \
           --exclude=CMakeFiles --exclude=*.cmake --exclude=Makefile \
           --exclude=rtl_app_ver.h .
       - name: Upload Artifact

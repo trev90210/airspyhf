@@ -167,7 +167,7 @@ jobs:
     - name: package and upload
       uses: actions/upload-artifact@v4
       with:
-        name: rtl-sdr-blog_dist
+        name: airspy_dist
         path: |
             dist/lib/airspy.lib
             dist/bin
