@@ -74,7 +74,7 @@ else()
 		 add_definitions(-DAIRSPYHF_BIG_ENDIAN)
 	endif(${BIGENDIAN})
 endif()
-find_package(LibUSB REQUIRED)
+find_package(LIBUSB REQUIRED)
 find_package(Threads REQUIRED)
 
 include_directories(${LIBUSB_INCLUDE_DIR} ${THREADS_PTHREADS_INCLUDE_DIR})
