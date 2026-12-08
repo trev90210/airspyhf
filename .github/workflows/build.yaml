@@ -33,7 +33,7 @@ jobs:
       - name: compress
         run: |
           tar zcvf libairspy_build_${{ matrix.os }}.tar.gz \
-          --directory=libairspyhf/ tools/ \
+          --directory=libairspyhf/  \
           --exclude=CMakeFiles \
           --exclude=*.cmake \
           --exclude=Makefile .
