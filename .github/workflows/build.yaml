@@ -36,8 +36,7 @@ jobs:
           --directory=libairspyhf tools \
           --exclude=CMakeFiles \
           --exclude=*.cmake \
-          --exclude=Makefile \
-          --exclude=rtl_app_ver.h .
+          --exclude=Makefile .
       - name: Upload Artifact
         uses: actions/upload-artifact@v4
         with:
@@ -66,8 +65,9 @@ jobs:
           ls -lasR
           echo ***********
           tar zcvf libairspy_build_${{ matrix.os }}.tar.gz --directory=libairspyhf \
-          --exclude=CMakeFiles --exclude=*.cmake --exclude=Makefile \
-          --exclude=rtl_app_ver.h .
+          --exclude=CMakeFiles \
+          --exclude=*.cmake \
+          --exclude=Makefile .
       - name: Upload Artifact
         uses: actions/upload-artifact@v4
         with:
