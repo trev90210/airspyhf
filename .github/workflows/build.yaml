@@ -97,7 +97,7 @@ jobs:
           cmake ../ 
           make
       - name: list
-        run |
+        run: |
           ls -lashR
       - name: compress
         run: |
