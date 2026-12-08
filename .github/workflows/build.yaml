@@ -96,6 +96,9 @@ jobs:
           cd build
           cmake ../ 
           make
+      - name: list
+        run |
+          ls -lashR
       - name: compress
         run: |
           tar zcvf libairspy_build_win64.tar.gz \
